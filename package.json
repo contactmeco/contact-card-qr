@@ -1,0 +1,12 @@
+{
+  "name": "contact-card-qr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Put your contact details in a QR code. Runs in the browser and sends nothing anywhere.",
+  "license": "MIT",
+  "homepage": "https://contactme.co/digital-business-card/qr-code-generator",
+  "main": "contact-card.js",
+  "scripts": {
+    "test": "node --test test.js"
+  }
+}
