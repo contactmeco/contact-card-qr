@@ -1,7 +1,8 @@
-# Contact card QR code
+# Contact QR code generator
 
-Type your details and get a QR code that saves you to someone's phone. It works
-offline, and nothing you type leaves the browser.
+A free vCard QR code generator. Type your details and get a QR code for your
+business card that saves you to someone's phone. It works offline, and nothing
+you type leaves the browser.
 
 **[Try it on contactme.co](https://contactme.co/digital-business-card/qr-code-generator)**, or download this folder and open `index.html`.
 
